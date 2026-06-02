@@ -1,0 +1,29 @@
+{
+  // This workspace is React/TypeScript (employee-portal-ai). Python scripts are
+  // optional utilities under chat-prompt-library/ — disable Pylance here to
+  // stop the endless "N files to analyze" notification (no Restart command needed).
+  "python.languageServer": "None",
+  "python.linting.enabled": false,
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.analysis.indexing": false,
+  "python.analysis.autoImportCompletions": false,
+  "python.analysis.autoSearchPaths": false,
+  "python.analysis.exclude": [
+    "**/.venv/**",
+    "**/.prompt-export-venv/**",
+    "**/node_modules/**",
+    "**/dist/**"
+  ],
+  "python.terminal.activateEnvironment": false,
+  "files.watcherExclude": {
+    "**/.venv/**": true,
+    "**/.prompt-export-venv/**": true,
+    "**/node_modules/**": true
+  },
+  "search.exclude": {
+    "**/.venv": true,
+    "**/.prompt-export-venv": true,
+    "**/node_modules": true
+  }
+}

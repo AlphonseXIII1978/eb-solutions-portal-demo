@@ -1,0 +1,3 @@
+file '/Users/takumi/Desktop/My_Cursor/Project_6/demo-video/raw/title-card.mp4'
+file '/Users/takumi/Desktop/My_Cursor/Project_6/demo-video/raw/portal-walkthrough.mp4'
+file '/Users/takumi/Desktop/My_Cursor/Project_6/demo-video/raw/end-card.mp4'

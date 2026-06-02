@@ -1,0 +1,14 @@
+{
+  "name": "employee-portal-demo-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "record": "node scripts/record-demo.mjs",
+    "compose": "node scripts/compose-demo.mjs",
+    "build": "node scripts/run-all.mjs"
+  },
+  "devDependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "playwright": "^1.51.0"
+  }
+}

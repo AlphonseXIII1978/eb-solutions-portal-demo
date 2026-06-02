@@ -1,0 +1,12 @@
+node_modules/
+demo-video/node_modules/
+demo-video/.playwright-browsers/
+dist/
+*.local
+.DS_Store
+.venv/
+.prompt-export-venv/
+__pycache__/
+*.pyc
+.env
+.env.*
